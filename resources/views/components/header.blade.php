@@ -71,7 +71,7 @@
                     <a href="{{ url('transactions') }}" class="nav-item nav-link">
                         <i class="fa fa-exchange-alt me-2"></i>Transactions
                     </a>
-
+<!-- 
                     <a href="{{ url('withdraw.form') }}" class="nav-item nav-link">
                         <i class="fa fa-paper-plane me-2"></i>Transfers
                     </a>
@@ -86,7 +86,7 @@
 
                     <a href="#" class="nav-item nav-link">
                         <i class="fa fa-chart-line me-2"></i>Reports
-                    </a>
+                    </a> -->
 
                     <a href="#" class="nav-item nav-link">
                         <i class="fa fa-cogs me-2"></i>Settings
